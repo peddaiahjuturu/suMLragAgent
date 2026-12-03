@@ -71,7 +71,7 @@ Key packages (see [requirements.txt](requirements.txt) for the full pinned list,
 
 ## Reproduce
 
-### Setup (for anyone cloning this repo)
+### Setup (with python 3.11 or 3.12)
 
 1. **Create a virtual environment** (from the repo root):
    ```powershell
